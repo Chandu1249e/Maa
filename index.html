@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Amma!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked-scroll">
+
+    <!-- Audio Element (Hidden) -->
+    <audio id="bgMusic" loop>
+        <source src="assets/my_song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Welcome Overlay -->
+    <div id="welcome-screen" class="screen flex-center">
+        <div class="welcome-content glass-panel">
+            <h1 class="cursive-title gradient-text">Happy Birthday, Amma!</h1>
+            <p class="subtitle">A special journey of memories just for you...</p>
+            <button id="start-btn" class="glow-on-hover">Play Music & Start Journey</button>
+            <p class="instruction-text">Turn on your volume 🔊</p>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden until started) -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Hero Section -->
+        <section class="hero flex-center">
+            <div class="hero-text fade-in-element">
+                <h2 class="cursive-title">To the most wonderful Amma</h2>
+                <p>Scroll down to relive our beautiful memories...</p>
+                <div class="scroll-indicator">
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memory Timeline -->
+        <div class="timeline">
+            
+            <!-- Memory 1 -->
+            <section class="memory-section left-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776249960.jpg" alt="Precious Moments">
+                    </div>
+                    <div class="text-content">
+                        <h3>Precious Moments</h3>
+                        <p>Every moment spent with you is a treasure. Thank you for always being there with so much love.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 2 -->
+            <section class="memory-section right-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776249989.jpg" alt="Always Smiling">
+                    </div>
+                    <div class="text-content">
+                        <h3>Your Beautiful Smile</h3>
+                        <p>Your smile lights up every room and brings joy to our lives. Never lose that beautiful radiance.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 3 -->
+            <section class="memory-section left-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776250098.jpg" alt="Beautiful Inside and Out">
+                    </div>
+                    <div class="text-content">
+                        <h3>Beautiful Inside & Out</h3>
+                        <p>Just like these flowers, you bring color, warmth, and beauty into everything you do.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 4 -->
+            <section class="memory-section right-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776250104.jpg" alt="Elegance and Grace">
+                    </div>
+                    <div class="text-content">
+                        <h3>Elegance & Grace</h3>
+                        <p>Your grace and elegance inspire me every day. You are my biggest role model and best friend.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 5 -->
+            <section class="memory-section left-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776250173.jpg" alt="Deserving of Every Rose">
+                    </div>
+                    <div class="text-content">
+                        <h3>Deserving of the World</h3>
+                        <p>You deserve all the roses, all the love, and all the happiness in the world today and always!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 6 -->
+            <section class="memory-section right-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776745741.jpg" alt="A Beautiful Bond">
+                    </div>
+                    <div class="text-content">
+                        <h3>A Beautiful Bond</h3>
+                        <p>Together we share a bond that grows stronger every single day.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 7 -->
+            <section class="memory-section left-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776745792.jpg" alt="Celebrations and Love">
+                    </div>
+                    <div class="text-content">
+                        <h3>Celebrations & Love</h3>
+                        <p>Surrounded by love, kisses, and cake! You are the heart of our family.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 8 -->
+            <section class="memory-section right-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776745817.jpg" alt="From the Beginning">
+                    </div>
+                    <div class="text-content">
+                        <h3>From the Beginning</h3>
+                        <p>You've been holding my hand and guiding me since day one.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 9 -->
+            <section class="memory-section left-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776745859.jpg" alt="A Touch of Nature">
+                    </div>
+                    <div class="text-content">
+                        <h3>A Touch of Nature</h3>
+                        <p>Your spirit is as vibrant and beautiful as the colors of spring.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory 10 -->
+            <section class="memory-section right-align">
+                <div class="memory-card slide-up-element glass-panel">
+                    <div class="image-wrapper">
+                        <img src="assets/media__1778776745891.jpg" alt="A Lifetime of Grace">
+                    </div>
+                    <div class="text-content">
+                        <h3>A Lifetime of Grace</h3>
+                        <p>From your youngest days to now, your grace has always shone brightly.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Footer / Final Message -->
+        <section class="final-message flex-center fade-in-element" style="height: auto; min-height: 100vh; padding: 4rem 2rem;">
+            <div class="glass-panel text-center" style="max-width: 800px;">
+                <p class="closing-text" style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem;">Amma, You are the reason behind my smile, my strength, and my happiness.<br>No matter how old I grow, I will always be your little child who finds comfort in your love and care.</p>
+
+                <p class="closing-text" style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem;">Thank you for every sacrifice you made silently,<br>for every sleepless night,<br>for every prayer you said for me,<br>and for loving me unconditionally even on my worst days.</p>
+
+                <p class="closing-text" style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem;">You are not just my mother,<br>you are my home, my safe place, and my biggest blessing. 🌸</p>
+
+                <p class="closing-text" style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem;">I may not say it every day, but I am truly lucky and proud to have you in my life.<br>I hope this birthday brings you as much happiness as you have given to everyone around you.</p>
+
+                <p class="closing-text" style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem;">May your smile always shine bright,<br>may your heart always stay peaceful,<br>and may all your dreams come true. ✨</p>
+
+                <h2 class="cursive-title gradient-text" style="font-size: 3.5rem; margin-top: 2rem;">I love you endlessly, Maa,<br>Happy Birthday once again ❤️🎂</h2>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
